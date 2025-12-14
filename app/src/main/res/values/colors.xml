@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="divider_two">#262626</color>
+    <color name="gradient_center">#de45b8</color>
+    <color name="gradient_end">#f14a0a</color>
+    <color name="gradient_start">#0384f0</color>
+    <color name="second_text">#98989a</color>
+    <color name="white_text">#ffffff</color>
+    <color name="soft_white">#fcfcfd</color>
+</resources>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.gms.ads.nativead.NativeAdView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="5dp"
+    android:background="@drawable/background_followers_item">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/background"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        app:cardBackgroundColor="@android:color/transparent">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="11dp">
+
+            <com.mikhaellopez.circularimageview.CircularImageView
+                android:id="@+id/applogo"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:scaleType="centerInside"
+                android:layout_centerVertical="true"
+                app:civ_border_color_end="@color/gradient_end"
+                app:civ_border_color_start="@color/gradient_center"
+                app:civ_border_width="1.3dp" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="30dp"
+                android:layout_marginStart="10dp"
+                android:layout_toEndOf="@+id/applogo">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/ad_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:ellipsize="end"
+                    android:layout_marginBottom="1dp"
+                    android:maxLines="1"
+                    android:textSize="9sp"
+                    app:fontFamily="@font/roboto_medium_numbers" />
+
+                <RelativeLayout
+                    android:id="@+id/adindicator"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:layout_below="@id/ad_title"
+                    android:background="@drawable/adlabelbg">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/adlabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_centerInParent="true"
+                        android:layout_marginStart="1dp"
+                        android:layout_marginTop="1dp"
+                        android:layout_marginEnd="1dp"
+                        android:layout_marginBottom="1dp"
+                        android:fontFamily="@font/roboto_medium_numbers"
+                        android:gravity="center"
+                        android:text="Ad"
+                        android:textColor="@color/black"
+                        android:textSize="6sp"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/ad_provider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/ad_title"
+                    android:layout_toEndOf="@+id/adindicator"
+                    android:layout_marginStart="5dp"
+                    android:transitionName="username"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/roboto_medium_numbers"
+                    android:textSize="8sp" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_below="@+id/ad_provider"
+                    android:layout_centerHorizontal="true"
+                    android:layout_height="15dp"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="4dp"
+                    android:clipChildren="false"
+                    android:clipToPadding="false">
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@android:color/transparent"
+                        android:elevation="0dp"
+                        app:cardBackgroundColor="@android:color/transparent"
+                        app:cardCornerRadius="4dp"
+                        app:cardElevation="0dp">
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+
+                            <!-- Gradient Button -->
+                            <LinearLayout
+                                android:id="@+id/selectUserLinearLyt"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:background="@drawable/instagram_gradient"
+                                android:gravity="center"
+                                android:clipChildren="false"
+                                android:clipToPadding="false">
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:layout_width="match_parent"
+                                    android:id="@+id/ad_call_to_action"
+                                    android:textStyle="bold"
+                                    app:fontFamily="@font/roboto_medium_numbers"
+                                    android:textSize="10sp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center_horizontal"
+                                    android:gravity="center_horizontal"
+                                    app:tint="@color/white" />
+
+                            </LinearLayout>
+
+                            <!-- Shine Effect -->
+                            <ImageView
+                                android:id="@+id/shine"
+                                android:layout_width="50dp"
+                                android:layout_height="68dp"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="-50dp"
+                                android:layout_marginTop="0dp"
+                                android:layout_marginBottom="0dp"
+                                android:contentDescription="@string/app_name"
+                                android:rotation="20"
+                                android:alpha="0.6"
+                                android:src="@drawable/shine_effect"
+                                android:visibility="invisible" />
+                        </FrameLayout>
+                    </androidx.cardview.widget.CardView>
+                </RelativeLayout>
+
+
+            </RelativeLayout>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</com.google.android.gms.ads.nativead.NativeAdView>
