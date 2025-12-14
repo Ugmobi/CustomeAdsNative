@@ -50,6 +50,8 @@ class MainActivity : AppCompatActivity() {
             insets
         }
 
+        recyclerviewrecent = findViewById(R.id.recyclerviewrecent)
+
         recyclerviewrecent.layoutManager = LinearLayoutManager(this@MainActivity)
         adapter = RecentSearchAdapter(userList.toMutableList(), this@MainActivity){
 
